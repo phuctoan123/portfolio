@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio homepage of Phuc Toan with immersive 3D visuals, glassmorphism, and refined modern interaction.">
+  <title>Phuc Toan | Portfolio</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-layer" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Toàn Phúc home">
+        <span class="brand-mark">TP</span>
+        <span>Toàn Phúc</span>
+      </a>
+
+      <div class="nav-links" aria-label="Portfolio sections">
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <button class="theme-toggle" type="button" aria-label="Switch color mode" aria-pressed="false">
+        <span class="toggle-track" aria-hidden="true">
+          <span class="toggle-thumb">
+            <svg class="sun-icon" viewBox="0 0 24 24" focusable="false" aria-hidden="true">
+              <path d="M12 17.2A5.2 5.2 0 1 0 12 6.8a5.2 5.2 0 0 0 0 10.4Zm0 3.8v-2.1m0-13.8V3m9 9h-2.1M5.1 12H3m15.4 6.4-1.5-1.5M7.1 7.1 5.6 5.6m12.8 0-1.5 1.5M7.1 16.9l-1.5 1.5" />
+            </svg>
+            <svg class="moon-icon" viewBox="0 0 24 24" focusable="false" aria-hidden="true">
+              <path d="M20.4 14.6A7.9 7.9 0 0 1 9.4 3.6 8.9 8.9 0 1 0 20.4 14.6Z" />
+            </svg>
+          </span>
+        </span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="home" class="hero">
+    <section class="hero-copy" aria-labelledby="portfolio-title">
+      <p class="eyebrow">Creative developer and digital product designer</p>
+      <h1 id="portfolio-title">Toàn Phúc</h1>
+      <p class="hero-tagline">
+        I shape calm, cinematic interfaces with fast code, meaningful motion, and a quietly premium sense of depth.
+      </p>
+
+      <div class="hero-actions" aria-label="Primary actions">
+        <a class="primary-action" href="#work">
+          <span>View Work</span>
+          <svg viewBox="0 0 24 24" focusable="false" aria-hidden="true">
+            <path d="M5 12h14m-6-6 6 6-6 6" />
+          </svg>
+        </a>
+        <a class="secondary-action" href="#contact">
+          <span>Contact</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="hero-visual" aria-label="Immersive abstract portfolio visual">
+      <div id="three-stage" class="three-stage" aria-hidden="true">
+        <div class="fallback-sculpture">
+          <span class="fallback-ring ring-one"></span>
+          <span class="fallback-ring ring-two"></span>
+          <span class="fallback-core"></span>
+          <span class="fallback-panel panel-one"></span>
+          <span class="fallback-panel panel-two"></span>
+        </div>
+      </div>
+
+      <article class="floating-card card-profile" data-depth="0.15">
+        <span class="mini-label">Available</span>
+        <strong>Selected freelance builds</strong>
+      </article>
+
+      <article class="floating-card card-stack" data-depth="-0.18">
+        <span class="skill-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false">
+            <path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Zm0 0v9m8-4.5-8 4.5m-8-4.5 8 4.5" />
+          </svg>
+        </span>
+        <span>3D Web</span>
+      </article>
+
+      <article class="floating-card card-system" data-depth="0.24">
+        <span class="skill-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false">
+            <path d="M4 6.5h16M4 12h16M4 17.5h10" />
+          </svg>
+        </span>
+        <span>Design Systems</span>
+      </article>
+    </section>
+
+    <div id="skills" class="skill-dock" aria-label="Featured skills">
+      <article class="skill-card">
+        <span class="skill-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false">
+            <path d="M5 16 3 12l2-4m14 8 2-4-2-4M9 19l6-14" />
+          </svg>
+        </span>
+        <strong>Frontend</strong>
+        <span>React, HTML, CSS, JS</span>
+      </article>
+      <article class="skill-card">
+        <span class="skill-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false">
+            <path d="M12 3v18m7-9H5m11.5-6.5-9 13m9 0-9-13" />
+          </svg>
+        </span>
+        <strong>Motion</strong>
+        <span>Micro-interactions</span>
+      </article>
+      <article class="skill-card">
+        <span class="skill-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false">
+            <path d="M4 5h16v14H4zM8 9h8M8 13h5" />
+          </svg>
+        </span>
+        <strong>Product UI</strong>
+        <span>Clean, scalable flows</span>
+      </article>
+    </div>
+
+    <a class="scroll-indicator" href="#work" aria-label="Scroll to featured work">
+      <span></span>
+    </a>
+  </main>
+
+  <section id="work" class="preview-band" aria-label="Featured work preview">
+    <div class="preview-inner">
+      <p class="eyebrow">Featured Direction</p>
+      <h2>Interfaces with depth, restraint, and high signal.</h2>
+      <p>
+        A portfolio homepage tuned for premium first impressions, strong visual hierarchy, and interactive polish.
+      </p>
+    </div>
+  </section>
+
+  <footer id="contact" class="site-footer">
+    <a href="mailto:hello@toanphuc.dev">hello@toanphuc.dev</a>
+    <span>2026 Portfolio Concept</span>
+  </footer>
+
+  <script defer src="script.js"></script>
+</body>
+</html>
